@@ -11,6 +11,6 @@ GROUP BY e.department_id
 )
 SELECT d.name AS department_name, dept_avg.dept_avg
 FROM dept_avg
-JOIN df_departments d ON d.id = dept_avg.department_id,
+JOIN df_departments d ON d.id::text = dept_avg.department_id,
 avg_salary
 WHERE dept_avg.dept_avg > avg_salary.overall_avg

@@ -1,0 +1,125 @@
+[2025-08-09T08:36:47.321+0000] {processor.py:186} INFO - Started process (PID=310) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:36:47.322+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:36:47.323+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:36:47.323+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:36:47.325+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:36:47.334+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.018 seconds
+[2025-08-09T08:37:17.771+0000] {processor.py:186} INFO - Started process (PID=324) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:37:17.772+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:37:17.774+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:37:17.774+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:37:17.775+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:37:17.785+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.018 seconds
+[2025-08-09T08:37:48.228+0000] {processor.py:186} INFO - Started process (PID=338) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:37:48.229+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:37:48.231+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:37:48.231+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:37:48.232+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:37:48.243+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.019 seconds
+[2025-08-09T08:38:18.700+0000] {processor.py:186} INFO - Started process (PID=358) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:38:18.700+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:38:18.702+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:38:18.702+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:38:18.704+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:38:18.714+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.018 seconds
+[2025-08-09T08:38:49.164+0000] {processor.py:186} INFO - Started process (PID=371) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:38:49.164+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:38:49.167+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:38:49.166+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:38:49.168+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:38:49.178+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.019 seconds
+[2025-08-09T08:39:19.652+0000] {processor.py:186} INFO - Started process (PID=385) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:39:19.653+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:39:19.655+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:39:19.655+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:39:19.657+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:39:19.666+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.018 seconds
+[2025-08-09T08:39:50.112+0000] {processor.py:186} INFO - Started process (PID=399) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:39:50.113+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:39:50.115+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:39:50.114+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:39:50.116+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:39:50.126+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.019 seconds
+[2025-08-09T08:40:20.571+0000] {processor.py:186} INFO - Started process (PID=413) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:40:20.572+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:40:20.573+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:20.573+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:40:20.575+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:40:20.584+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.017 seconds
+[2025-08-09T08:40:50.642+0000] {processor.py:186} INFO - Started process (PID=433) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:40:50.642+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:40:50.645+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:50.644+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:40:50.646+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:40:50.656+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.019 seconds
+[2025-08-09T08:41:21.156+0000] {processor.py:186} INFO - Started process (PID=447) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:41:21.157+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:41:21.159+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:41:21.158+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:41:21.160+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:41:21.169+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.017 seconds
+[2025-08-09T08:41:51.639+0000] {processor.py:186} INFO - Started process (PID=461) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:41:51.640+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:41:51.642+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:41:51.641+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:41:51.643+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:41:51.653+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.019 seconds
+[2025-08-09T08:42:22.104+0000] {processor.py:186} INFO - Started process (PID=475) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:42:22.104+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:42:22.106+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:42:22.106+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:42:22.108+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:42:22.119+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.019 seconds
+[2025-08-09T08:42:52.571+0000] {processor.py:186} INFO - Started process (PID=489) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:42:52.572+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:42:52.573+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:42:52.573+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:42:52.575+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:42:52.584+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.018 seconds
+[2025-08-09T08:43:23.034+0000] {processor.py:186} INFO - Started process (PID=503) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:43:23.035+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:43:23.037+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:43:23.037+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:43:23.039+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:43:23.048+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.018 seconds
+[2025-08-09T08:43:53.487+0000] {processor.py:186} INFO - Started process (PID=517) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:43:53.487+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:43:53.489+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:43:53.489+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:43:53.491+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:43:53.501+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.018 seconds
+[2025-08-09T08:44:23.937+0000] {processor.py:186} INFO - Started process (PID=531) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:44:23.938+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:44:23.940+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:44:23.940+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:44:23.942+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:44:23.952+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.020 seconds
+[2025-08-09T08:44:54.394+0000] {processor.py:186} INFO - Started process (PID=545) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:44:54.395+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:44:54.397+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:44:54.397+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:44:54.398+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:44:54.408+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.018 seconds
+[2025-08-09T08:45:24.843+0000] {processor.py:186} INFO - Started process (PID=559) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:45:24.844+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:45:24.846+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:45:24.845+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:45:24.847+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:45:24.857+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.019 seconds
+[2025-08-09T08:45:55.300+0000] {processor.py:186} INFO - Started process (PID=573) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:45:55.301+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:45:55.304+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:45:55.303+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:45:55.306+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:45:55.317+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.022 seconds
+[2025-08-09T08:46:25.756+0000] {processor.py:186} INFO - Started process (PID=587) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:46:25.757+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:46:25.758+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:46:25.758+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:46:25.760+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:46:25.769+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.018 seconds
+[2025-08-09T08:46:56.231+0000] {processor.py:186} INFO - Started process (PID=601) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:46:56.232+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:46:56.233+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:46:56.233+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:46:56.235+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:46:56.245+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.019 seconds
+[2025-08-09T08:47:26.689+0000] {processor.py:186} INFO - Started process (PID=615) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:47:26.689+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:47:26.691+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:47:26.691+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:47:26.693+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:47:26.703+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.019 seconds
+[2025-08-09T08:47:57.145+0000] {processor.py:186} INFO - Started process (PID=629) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:47:57.146+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:47:57.148+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:47:57.147+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:47:57.149+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:47:57.159+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.018 seconds
+[2025-08-09T08:48:27.610+0000] {processor.py:186} INFO - Started process (PID=643) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:48:27.611+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:48:27.613+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:48:27.613+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:48:27.615+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:48:27.625+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.021 seconds
+[2025-08-09T08:48:58.069+0000] {processor.py:186} INFO - Started process (PID=657) to work on /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:48:58.069+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx for tasks to queue
+[2025-08-09T08:48:58.071+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:48:58.071+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:48:58.072+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx
+[2025-08-09T08:48:58.081+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/output/etl_test/daily_activity_2025-08-09.xlsx took 0.017 seconds

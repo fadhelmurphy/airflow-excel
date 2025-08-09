@@ -2,7 +2,7 @@
 SELECT e.name, d.name AS department, s.salary
 FROM df_salaries s
 JOIN df_employees e ON s.employee_id = e.id
-JOIN df_departments d ON e.department_id = d.id
+JOIN df_departments d ON e.department_id = d.id::text
 WHERE s.effective_date = (
 SELECT MAX(effective_date)
 FROM df_salaries s2

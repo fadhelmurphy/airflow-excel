@@ -1,0 +1,351 @@
+[2025-08-09T08:24:19.830+0000] {processor.py:186} INFO - Started process (PID=59) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:24:19.831+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:24:19.833+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:24:19.833+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:24:20.913+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:24:21.093+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:24:21.092+0000] {override.py:1858} INFO - Created Permission View: can delete on DAG:excel_to_postgres_queries
+[2025-08-09T08:24:21.099+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:24:21.099+0000] {override.py:1858} INFO - Created Permission View: can edit on DAG:excel_to_postgres_queries
+[2025-08-09T08:24:21.103+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:24:21.103+0000] {override.py:1858} INFO - Created Permission View: can read on DAG:excel_to_postgres_queries
+[2025-08-09T08:24:21.104+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:24:21.104+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:24:21.112+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:24:21.112+0000] {dag.py:3234} INFO - Creating ORM DAG for excel_to_postgres_queries
+[2025-08-09T08:24:21.113+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:24:21.113+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:24:21.126+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 1.300 seconds
+[2025-08-09T08:26:46.316+0000] {processor.py:186} INFO - Started process (PID=59) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:26:46.317+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:26:46.319+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:26:46.319+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:26:47.392+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:26:47.602+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:26:47.602+0000] {override.py:1858} INFO - Created Permission View: can delete on DAG:excel_to_postgres_queries
+[2025-08-09T08:26:47.609+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:26:47.609+0000] {override.py:1858} INFO - Created Permission View: can read on DAG:excel_to_postgres_queries
+[2025-08-09T08:26:47.613+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:26:47.613+0000] {override.py:1858} INFO - Created Permission View: can edit on DAG:excel_to_postgres_queries
+[2025-08-09T08:26:47.614+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:26:47.614+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:26:47.624+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:26:47.623+0000] {dag.py:3234} INFO - Creating ORM DAG for excel_to_postgres_queries
+[2025-08-09T08:26:47.625+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:26:47.625+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:26:47.650+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 1.338 seconds
+[2025-08-09T08:27:17.877+0000] {processor.py:186} INFO - Started process (PID=77) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:27:17.882+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:27:17.884+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:27:17.884+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:27:18.240+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:27:18.255+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:27:18.255+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:27:18.263+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:27:18.263+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:27:18.284+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.415 seconds
+[2025-08-09T08:27:48.482+0000] {processor.py:186} INFO - Started process (PID=89) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:27:48.483+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:27:48.485+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:27:48.484+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:27:48.821+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:27:48.836+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:27:48.836+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:27:48.844+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:27:48.844+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:27:48.860+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.382 seconds
+[2025-08-09T08:28:19.051+0000] {processor.py:186} INFO - Started process (PID=101) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:28:19.051+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:28:19.053+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:28:19.053+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:28:19.392+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:28:19.407+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:28:19.407+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:28:19.416+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:28:19.415+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:28:19.426+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.380 seconds
+[2025-08-09T08:28:49.622+0000] {processor.py:186} INFO - Started process (PID=113) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:28:49.623+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:28:49.625+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:28:49.625+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:28:49.957+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:28:49.971+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:28:49.971+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:28:49.978+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:28:49.978+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:28:49.993+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.375 seconds
+[2025-08-09T08:29:20.187+0000] {processor.py:186} INFO - Started process (PID=125) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:29:20.188+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:29:20.191+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:29:20.190+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:29:20.527+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:29:20.545+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:29:20.545+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:29:20.554+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:29:20.554+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:29:20.571+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.388 seconds
+[2025-08-09T08:29:50.765+0000] {processor.py:186} INFO - Started process (PID=137) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:29:50.765+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:29:50.767+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:29:50.767+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:29:51.102+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:29:51.121+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:29:51.121+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:29:51.130+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:29:51.130+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:29:51.145+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.385 seconds
+[2025-08-09T08:30:21.334+0000] {processor.py:186} INFO - Started process (PID=149) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:30:21.335+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:30:21.337+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:30:21.337+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:30:21.679+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:30:21.695+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:30:21.695+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:30:21.702+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:30:21.702+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:30:21.715+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.385 seconds
+[2025-08-09T08:30:52.039+0000] {processor.py:186} INFO - Started process (PID=161) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:30:52.040+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:30:52.043+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:30:52.042+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:30:52.268+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:30:52.286+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:30:52.285+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:30:52.297+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:30:52.297+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:30:52.313+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.282 seconds
+[2025-08-09T08:31:22.518+0000] {processor.py:186} INFO - Started process (PID=173) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:31:22.518+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:31:22.520+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:31:22.520+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:31:22.745+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:31:22.766+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:31:22.766+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:31:22.775+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:31:22.775+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:31:22.788+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.275 seconds
+[2025-08-09T08:31:53.025+0000] {processor.py:186} INFO - Started process (PID=186) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:31:53.026+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:31:53.028+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:31:53.028+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:31:53.243+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:31:53.261+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:31:53.261+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:31:53.271+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:31:53.271+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:31:53.285+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.264 seconds
+[2025-08-09T08:32:23.500+0000] {processor.py:186} INFO - Started process (PID=201) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:32:23.501+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:32:23.503+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:32:23.503+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:32:23.725+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:32:23.743+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:32:23.742+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:32:23.754+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:32:23.754+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:32:23.768+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.272 seconds
+[2025-08-09T08:32:53.932+0000] {processor.py:186} INFO - Started process (PID=214) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:32:53.933+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:32:53.935+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:32:53.934+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:32:54.149+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:32:54.166+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:32:54.166+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:32:54.176+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:32:54.175+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:32:54.189+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.261 seconds
+[2025-08-09T08:33:24.354+0000] {processor.py:186} INFO - Started process (PID=227) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:33:24.354+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:33:24.356+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:33:24.356+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:33:24.571+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:33:24.587+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:33:24.587+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:33:24.596+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:33:24.596+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:33:24.609+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.259 seconds
+[2025-08-09T08:33:54.789+0000] {processor.py:186} INFO - Started process (PID=240) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:33:54.790+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:33:54.792+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:33:54.792+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:33:55.005+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:33:55.021+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:33:55.021+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:33:55.030+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:33:55.030+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:33:55.042+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.257 seconds
+[2025-08-09T08:34:25.210+0000] {processor.py:186} INFO - Started process (PID=253) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:34:25.211+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:34:25.213+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:34:25.213+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:34:25.432+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:34:25.447+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:34:25.447+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:34:25.456+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:34:25.456+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:34:25.469+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.264 seconds
+[2025-08-09T08:34:55.634+0000] {processor.py:186} INFO - Started process (PID=265) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:34:55.635+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:34:55.637+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:34:55.636+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:34:55.851+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:34:55.867+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:34:55.866+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:34:55.876+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:34:55.875+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:34:55.888+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.258 seconds
+[2025-08-09T08:35:26.056+0000] {processor.py:186} INFO - Started process (PID=278) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:35:26.056+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:35:26.059+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:35:26.058+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:35:26.273+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:35:26.290+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:35:26.289+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:35:26.299+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:35:26.299+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:35:26.312+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.261 seconds
+[2025-08-09T08:35:56.483+0000] {processor.py:186} INFO - Started process (PID=291) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:35:56.484+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:35:56.486+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:35:56.486+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:35:56.699+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:35:56.715+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:35:56.715+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:35:56.724+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:35:56.724+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:35:56.735+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.256 seconds
+[2025-08-09T08:36:26.897+0000] {processor.py:186} INFO - Started process (PID=304) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:36:26.898+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:36:26.901+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:36:26.901+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:36:27.142+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:36:27.160+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:36:27.159+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:36:27.169+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:36:27.169+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:36:27.184+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.292 seconds
+[2025-08-09T08:36:57.399+0000] {processor.py:186} INFO - Started process (PID=318) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:36:57.399+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:36:57.402+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:36:57.401+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:36:57.619+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:36:57.636+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:36:57.636+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:36:57.646+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:36:57.646+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:36:57.658+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.264 seconds
+[2025-08-09T08:37:27.847+0000] {processor.py:186} INFO - Started process (PID=332) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:37:27.849+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:37:27.851+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:37:27.850+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:37:28.074+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:37:28.091+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:37:28.090+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:37:28.100+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:37:28.100+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:37:28.114+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.272 seconds
+[2025-08-09T08:37:58.311+0000] {processor.py:186} INFO - Started process (PID=346) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:37:58.313+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:37:58.315+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:37:58.315+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:37:58.546+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:37:58.563+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:37:58.563+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:37:58.572+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:37:58.572+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:37:58.586+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.279 seconds
+[2025-08-09T08:38:28.780+0000] {processor.py:186} INFO - Started process (PID=360) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:38:28.781+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:38:28.783+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:38:28.783+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:38:29.005+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:38:29.021+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:38:29.021+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:38:29.031+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:38:29.031+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:38:29.043+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.268 seconds
+[2025-08-09T08:38:59.242+0000] {processor.py:186} INFO - Started process (PID=373) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:38:59.243+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:38:59.244+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:38:59.244+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:38:59.489+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:38:59.509+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:38:59.509+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:38:59.519+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:38:59.519+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:38:59.533+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.295 seconds
+[2025-08-09T08:39:29.732+0000] {processor.py:186} INFO - Started process (PID=387) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:39:29.732+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:39:29.734+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:39:29.734+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:39:29.953+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:39:29.969+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:39:29.969+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:39:29.981+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:39:29.980+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:39:29.994+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.268 seconds
+[2025-08-09T08:40:00.191+0000] {processor.py:186} INFO - Started process (PID=401) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:40:00.191+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:40:00.194+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:00.193+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:40:00.417+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:40:00.433+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:00.433+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:40:00.442+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:00.442+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:40:00.455+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.270 seconds
+[2025-08-09T08:40:22.588+0000] {processor.py:186} INFO - Started process (PID=414) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:40:22.588+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:40:22.590+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:22.590+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:40:22.821+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:40:22.891+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:22.890+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:40:22.899+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:22.899+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:40:22.913+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.330 seconds
+[2025-08-09T08:40:24.658+0000] {processor.py:186} INFO - Started process (PID=417) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:40:24.659+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:40:24.661+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:24.661+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:40:24.880+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:40:24.888+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:24.888+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:40:24.898+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:24.898+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:40:24.914+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.260 seconds
+[2025-08-09T08:40:26.947+0000] {processor.py:186} INFO - Started process (PID=419) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:40:26.948+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:40:26.950+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:26.950+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:40:27.166+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:40:27.174+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:27.174+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:40:27.186+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:27.186+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:40:27.200+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.257 seconds
+[2025-08-09T08:40:29.966+0000] {processor.py:186} INFO - Started process (PID=421) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:40:29.966+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:40:29.968+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:29.968+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:40:30.187+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:40:30.195+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:30.195+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:40:30.205+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:30.205+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:40:30.219+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.258 seconds
+[2025-08-09T08:41:00.722+0000] {processor.py:186} INFO - Started process (PID=435) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:41:00.723+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:41:00.725+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:41:00.725+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:41:00.949+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:41:01.019+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:41:01.019+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:41:01.027+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:41:01.027+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:41:01.040+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.322 seconds
+[2025-08-09T08:41:31.230+0000] {processor.py:186} INFO - Started process (PID=449) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:41:31.231+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:41:31.233+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:41:31.233+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:41:31.467+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:41:31.483+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:41:31.483+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:41:31.492+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:41:31.492+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:41:31.505+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.279 seconds
+[2025-08-09T08:42:01.722+0000] {processor.py:186} INFO - Started process (PID=463) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:42:01.723+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:42:01.725+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:42:01.725+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:42:01.948+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:42:01.964+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:42:01.964+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:42:01.974+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:42:01.973+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:42:01.985+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.267 seconds
+[2025-08-09T08:42:32.186+0000] {processor.py:186} INFO - Started process (PID=477) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:42:32.187+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:42:32.189+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:42:32.189+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:42:32.412+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:42:32.430+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:42:32.430+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:42:32.440+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:42:32.439+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:42:32.453+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.272 seconds
+[2025-08-09T08:43:02.643+0000] {processor.py:186} INFO - Started process (PID=491) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:43:02.644+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:43:02.646+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:43:02.646+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:43:02.878+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:43:02.895+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:43:02.894+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:43:02.904+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:43:02.904+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:43:02.917+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.278 seconds
+[2025-08-09T08:43:33.115+0000] {processor.py:186} INFO - Started process (PID=505) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:43:33.116+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:43:33.118+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:43:33.118+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:43:33.336+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:43:33.352+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:43:33.352+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:43:33.362+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:43:33.361+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:43:33.374+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.264 seconds
+[2025-08-09T08:44:03.564+0000] {processor.py:186} INFO - Started process (PID=519) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:44:03.565+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:44:03.567+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:44:03.567+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:44:03.786+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:44:03.802+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:44:03.802+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:44:03.812+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:44:03.812+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:44:03.823+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.263 seconds
+[2025-08-09T08:44:34.017+0000] {processor.py:186} INFO - Started process (PID=533) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:44:34.018+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:44:34.020+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:44:34.020+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:44:34.239+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:44:34.257+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:44:34.257+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:44:34.267+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:44:34.267+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:44:34.279+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.267 seconds
+[2025-08-09T08:45:04.471+0000] {processor.py:186} INFO - Started process (PID=547) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:45:04.472+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:45:04.474+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:45:04.473+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:45:04.693+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:45:04.710+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:45:04.710+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:45:04.719+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:45:04.719+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:45:04.732+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.266 seconds
+[2025-08-09T08:45:34.923+0000] {processor.py:186} INFO - Started process (PID=561) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:45:34.923+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:45:34.926+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:45:34.926+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:45:35.148+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:45:35.165+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:45:35.165+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:45:35.174+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:45:35.174+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:45:35.187+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.269 seconds
+[2025-08-09T08:46:05.384+0000] {processor.py:186} INFO - Started process (PID=575) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:46:05.385+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:46:05.387+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:46:05.387+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:46:05.604+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:46:05.620+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:46:05.620+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:46:05.630+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:46:05.630+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:46:05.643+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.264 seconds
+[2025-08-09T08:46:35.834+0000] {processor.py:186} INFO - Started process (PID=589) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:46:35.834+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:46:35.836+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:46:35.836+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:46:36.060+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:46:36.076+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:46:36.076+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:46:36.086+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:46:36.085+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:46:36.098+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.269 seconds
+[2025-08-09T08:47:06.307+0000] {processor.py:186} INFO - Started process (PID=603) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:47:06.308+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:47:06.311+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:47:06.310+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:47:06.531+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:47:06.547+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:47:06.547+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:47:06.557+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:47:06.557+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:47:06.569+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.266 seconds
+[2025-08-09T08:47:36.767+0000] {processor.py:186} INFO - Started process (PID=617) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:47:36.767+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:47:36.770+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:47:36.770+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:47:36.983+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:47:37.003+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:47:37.003+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:47:37.013+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:47:37.013+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:47:37.026+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.264 seconds
+[2025-08-09T08:48:07.223+0000] {processor.py:186} INFO - Started process (PID=631) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:48:07.225+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:48:07.228+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:48:07.228+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:48:07.453+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:48:07.470+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:48:07.470+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:48:07.481+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:48:07.481+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:48:07.495+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.276 seconds
+[2025-08-09T08:48:37.691+0000] {processor.py:186} INFO - Started process (PID=645) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:48:37.692+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:48:37.694+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:48:37.694+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:48:37.912+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:48:37.930+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:48:37.930+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:48:37.940+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:48:37.940+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:48:37.953+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.266 seconds
+[2025-08-09T08:49:08.143+0000] {processor.py:186} INFO - Started process (PID=659) to work on /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:49:08.144+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/excel_to_postgres.py for tasks to queue
+[2025-08-09T08:49:08.146+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:49:08.146+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:49:08.363+0000] {processor.py:925} INFO - DAG(s) 'excel_to_postgres_queries' retrieved from /opt/airflow/dags/excel_to_postgres.py
+[2025-08-09T08:49:08.379+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:49:08.379+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-08-09T08:49:08.388+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:49:08.388+0000] {dag.py:4138} INFO - Setting next_dagrun for excel_to_postgres_queries to None, run_after=None
+[2025-08-09T08:49:08.401+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/excel_to_postgres.py took 0.263 seconds

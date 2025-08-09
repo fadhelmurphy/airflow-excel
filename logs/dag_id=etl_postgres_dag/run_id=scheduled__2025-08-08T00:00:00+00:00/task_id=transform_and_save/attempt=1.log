@@ -1,0 +1,20 @@
+[2025-08-09T08:32:06.904+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-08-09T08:32:06.916+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: etl_postgres_dag.transform_and_save scheduled__2025-08-08T00:00:00+00:00 [queued]>
+[2025-08-09T08:32:06.923+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: etl_postgres_dag.transform_and_save scheduled__2025-08-08T00:00:00+00:00 [queued]>
+[2025-08-09T08:32:06.924+0000] {taskinstance.py:2856} INFO - Starting attempt 1 of 1
+[2025-08-09T08:32:07.089+0000] {taskinstance.py:2879} INFO - Executing <Task(PythonOperator): transform_and_save> on 2025-08-08 00:00:00+00:00
+[2025-08-09T08:32:07.095+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=155) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-08-09T08:32:07.096+0000] {standard_task_runner.py:72} INFO - Started process 157 to run task
+[2025-08-09T08:32:07.097+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'etl_postgres_dag', 'transform_and_save', 'scheduled__2025-08-08T00:00:00+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/etl_postgre.py', '--cfg-path', '/tmp/tmpqz4bhzkq']
+[2025-08-09T08:32:07.099+0000] {standard_task_runner.py:105} INFO - Job 6: Subtask transform_and_save
+[2025-08-09T08:32:07.135+0000] {task_command.py:467} INFO - Running <TaskInstance: etl_postgres_dag.transform_and_save scheduled__2025-08-08T00:00:00+00:00 [running]> on host 2049ea8e5e16
+[2025-08-09T08:32:07.197+0000] {taskinstance.py:3122} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='etl_postgres_dag' AIRFLOW_CTX_TASK_ID='transform_and_save' AIRFLOW_CTX_EXECUTION_DATE='2025-08-08T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-08-08T00:00:00+00:00'
+[2025-08-09T08:32:07.198+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-08-09T08:32:07.326+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-08-09T08:32:07.334+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-08-09T08:32:07.334+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=etl_postgres_dag, task_id=transform_and_save, run_id=scheduled__2025-08-08T00:00:00+00:00, execution_date=20250808T000000, start_date=20250809T083206, end_date=20250809T083207
+[2025-08-09T08:32:07.360+0000] {local_task_job_runner.py:261} INFO - Task exited with return code 0
+[2025-08-09T08:32:07.373+0000] {taskinstance.py:3891} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-08-09T08:32:07.375+0000] {local_task_job_runner.py:240} INFO - ::endgroup::

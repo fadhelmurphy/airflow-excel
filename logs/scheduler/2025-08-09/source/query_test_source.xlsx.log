@@ -1,0 +1,230 @@
+[2025-08-09T08:24:21.155+0000] {processor.py:186} INFO - Started process (PID=69) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:24:21.156+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:24:21.158+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:24:21.157+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:24:21.159+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:24:21.169+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.018 seconds
+[2025-08-09T08:26:47.691+0000] {processor.py:186} INFO - Started process (PID=69) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:26:47.692+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:26:47.696+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:26:47.696+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:26:47.700+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:26:47.716+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.032 seconds
+[2025-08-09T08:27:18.310+0000] {processor.py:186} INFO - Started process (PID=81) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:27:18.311+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:27:18.313+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:27:18.312+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:27:18.314+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:27:18.323+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.018 seconds
+[2025-08-09T08:27:48.886+0000] {processor.py:186} INFO - Started process (PID=93) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:27:48.887+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:27:48.889+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:27:48.888+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:27:48.890+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:27:48.901+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.019 seconds
+[2025-08-09T08:28:19.453+0000] {processor.py:186} INFO - Started process (PID=105) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:28:19.454+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:28:19.456+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:28:19.456+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:28:19.457+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:28:19.466+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.017 seconds
+[2025-08-09T08:28:50.020+0000] {processor.py:186} INFO - Started process (PID=117) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:28:50.020+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:28:50.022+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:28:50.022+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:28:50.023+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:28:50.034+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.019 seconds
+[2025-08-09T08:29:20.596+0000] {processor.py:186} INFO - Started process (PID=129) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:29:20.597+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:29:20.599+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:29:20.598+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:29:20.600+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:29:20.609+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.017 seconds
+[2025-08-09T08:29:51.171+0000] {processor.py:186} INFO - Started process (PID=141) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:29:51.172+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:29:51.173+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:29:51.173+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:29:51.175+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:29:51.184+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.017 seconds
+[2025-08-09T08:30:21.740+0000] {processor.py:186} INFO - Started process (PID=153) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:30:21.741+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:30:21.743+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:30:21.743+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:30:21.745+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:30:21.754+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.018 seconds
+[2025-08-09T08:30:52.337+0000] {processor.py:186} INFO - Started process (PID=165) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:30:52.337+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:30:52.339+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:30:52.339+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:30:52.340+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:30:52.351+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.018 seconds
+[2025-08-09T08:31:22.812+0000] {processor.py:186} INFO - Started process (PID=177) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:31:22.813+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:31:22.817+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:31:22.817+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:31:22.819+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:31:22.828+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.020 seconds
+[2025-08-09T08:31:53.310+0000] {processor.py:186} INFO - Started process (PID=190) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:31:53.311+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:31:53.316+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:31:53.315+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:31:53.317+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:31:53.328+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.022 seconds
+[2025-08-09T08:32:23.505+0000] {processor.py:186} INFO - Started process (PID=202) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:32:23.505+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:32:23.507+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:32:23.507+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:32:23.509+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:32:23.520+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.020 seconds
+[2025-08-09T08:32:53.937+0000] {processor.py:186} INFO - Started process (PID=215) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:32:53.938+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:32:53.939+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:32:53.939+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:32:53.941+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:32:53.954+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.022 seconds
+[2025-08-09T08:33:24.359+0000] {processor.py:186} INFO - Started process (PID=228) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:33:24.359+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:33:24.361+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:33:24.361+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:33:24.363+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:33:24.373+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.018 seconds
+[2025-08-09T08:33:54.795+0000] {processor.py:186} INFO - Started process (PID=241) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:33:54.798+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:33:54.799+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:33:54.799+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:33:54.801+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:33:54.810+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.018 seconds
+[2025-08-09T08:34:25.216+0000] {processor.py:186} INFO - Started process (PID=254) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:34:25.217+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:34:25.218+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:34:25.218+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:34:25.220+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:34:25.231+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.019 seconds
+[2025-08-09T08:34:55.640+0000] {processor.py:186} INFO - Started process (PID=266) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:34:55.641+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:34:55.643+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:34:55.642+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:34:55.644+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:34:55.658+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.023 seconds
+[2025-08-09T08:35:26.061+0000] {processor.py:186} INFO - Started process (PID=279) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:35:26.061+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:35:26.067+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:35:26.066+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:35:26.068+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:35:26.078+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.022 seconds
+[2025-08-09T08:35:56.488+0000] {processor.py:186} INFO - Started process (PID=292) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:35:56.489+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:35:56.491+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:35:56.491+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:35:56.493+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:35:56.503+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.019 seconds
+[2025-08-09T08:36:26.906+0000] {processor.py:186} INFO - Started process (PID=305) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:36:26.907+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:36:26.913+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:36:26.912+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:36:26.914+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:36:26.926+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.027 seconds
+[2025-08-09T08:36:57.403+0000] {processor.py:186} INFO - Started process (PID=319) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:36:57.404+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:36:57.405+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:36:57.405+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:36:57.407+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:36:57.418+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.019 seconds
+[2025-08-09T08:37:27.853+0000] {processor.py:186} INFO - Started process (PID=333) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:37:27.854+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:37:27.855+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:37:27.855+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:37:27.857+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:37:27.871+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.023 seconds
+[2025-08-09T08:37:58.318+0000] {processor.py:186} INFO - Started process (PID=347) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:37:58.318+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:37:58.320+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:37:58.320+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:37:58.323+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:37:58.333+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.020 seconds
+[2025-08-09T08:38:28.787+0000] {processor.py:186} INFO - Started process (PID=361) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:38:28.787+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:38:28.789+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:38:28.789+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:38:28.792+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:38:28.802+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.019 seconds
+[2025-08-09T08:38:59.247+0000] {processor.py:186} INFO - Started process (PID=374) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:38:59.247+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:38:59.249+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:38:59.249+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:38:59.252+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:38:59.265+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.022 seconds
+[2025-08-09T08:39:29.737+0000] {processor.py:186} INFO - Started process (PID=388) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:39:29.737+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:39:29.739+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:39:29.739+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:39:29.741+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:39:29.751+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.019 seconds
+[2025-08-09T08:40:00.196+0000] {processor.py:186} INFO - Started process (PID=402) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:40:00.196+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:40:00.198+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:00.198+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:40:00.203+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:40:00.213+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.022 seconds
+[2025-08-09T08:40:30.237+0000] {processor.py:186} INFO - Started process (PID=423) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:40:30.237+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:40:30.239+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:40:30.239+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:40:30.241+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:40:30.251+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.018 seconds
+[2025-08-09T08:41:00.728+0000] {processor.py:186} INFO - Started process (PID=436) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:41:00.729+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:41:00.731+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:41:00.731+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:41:00.733+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:41:00.744+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.020 seconds
+[2025-08-09T08:41:31.238+0000] {processor.py:186} INFO - Started process (PID=450) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:41:31.239+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:41:31.241+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:41:31.241+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:41:31.242+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:41:31.254+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.020 seconds
+[2025-08-09T08:42:01.731+0000] {processor.py:186} INFO - Started process (PID=464) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:42:01.732+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:42:01.734+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:42:01.733+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:42:01.736+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:42:01.749+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.022 seconds
+[2025-08-09T08:42:32.192+0000] {processor.py:186} INFO - Started process (PID=478) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:42:32.193+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:42:32.195+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:42:32.194+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:42:32.196+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:42:32.211+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.023 seconds
+[2025-08-09T08:43:02.650+0000] {processor.py:186} INFO - Started process (PID=492) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:43:02.650+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:43:02.652+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:43:02.652+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:43:02.653+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:43:02.667+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.021 seconds
+[2025-08-09T08:43:33.124+0000] {processor.py:186} INFO - Started process (PID=506) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:43:33.124+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:43:33.126+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:43:33.126+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:43:33.127+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:43:33.137+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.017 seconds
+[2025-08-09T08:44:03.570+0000] {processor.py:186} INFO - Started process (PID=520) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:44:03.570+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:44:03.572+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:44:03.572+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:44:03.574+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:44:03.586+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.021 seconds
+[2025-08-09T08:44:34.024+0000] {processor.py:186} INFO - Started process (PID=534) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:44:34.024+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:44:34.026+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:44:34.026+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:44:34.028+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:44:34.039+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.020 seconds
+[2025-08-09T08:45:04.479+0000] {processor.py:186} INFO - Started process (PID=548) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:45:04.480+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:45:04.482+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:45:04.481+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:45:04.483+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:45:04.495+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.019 seconds
+[2025-08-09T08:45:34.933+0000] {processor.py:186} INFO - Started process (PID=562) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:45:34.933+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:45:34.935+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:45:34.935+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:45:34.936+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:45:34.948+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.020 seconds
+[2025-08-09T08:46:05.392+0000] {processor.py:186} INFO - Started process (PID=576) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:46:05.393+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:46:05.395+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:46:05.395+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:46:05.396+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:46:05.407+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.019 seconds
+[2025-08-09T08:46:35.841+0000] {processor.py:186} INFO - Started process (PID=590) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:46:35.842+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:46:35.843+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:46:35.843+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:46:35.846+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:46:35.857+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.020 seconds
+[2025-08-09T08:47:06.314+0000] {processor.py:186} INFO - Started process (PID=604) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:47:06.315+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:47:06.317+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:47:06.317+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:47:06.318+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:47:06.329+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.019 seconds
+[2025-08-09T08:47:36.772+0000] {processor.py:186} INFO - Started process (PID=618) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:47:36.773+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:47:36.775+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:47:36.775+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:47:36.777+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:47:36.788+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.021 seconds
+[2025-08-09T08:48:07.230+0000] {processor.py:186} INFO - Started process (PID=632) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:48:07.230+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:48:07.232+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:48:07.232+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:48:07.234+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:48:07.244+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.019 seconds
+[2025-08-09T08:48:37.696+0000] {processor.py:186} INFO - Started process (PID=646) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:48:37.697+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:48:37.699+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:48:37.698+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:48:37.700+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:48:37.711+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.019 seconds
+[2025-08-09T08:49:08.148+0000] {processor.py:186} INFO - Started process (PID=660) to work on /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:49:08.149+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/source/query_test_source.xlsx for tasks to queue
+[2025-08-09T08:49:08.150+0000] {logging_mixin.py:190} INFO - [2025-08-09T08:49:08.150+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:49:08.152+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/source/query_test_source.xlsx
+[2025-08-09T08:49:08.163+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/source/query_test_source.xlsx took 0.020 seconds
